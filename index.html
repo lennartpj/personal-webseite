@@ -43,14 +43,11 @@
     />
     <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico" />
     <link rel="manifest" href="assets/favicon/site.webmanifest" />
-    <link
-      rel="stylesheet"
-      href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
-      integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm"
-      crossorigin="anonymous"
-    />
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/fontawesome.min.css" />
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/solid.min.css" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/utilities.css" />
+    <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css" />
   </head>
   <body>
     <header id="hero">
@@ -310,6 +307,18 @@
       </article>
     </section>
 
+    <!-- Travel map -->
+    <section id="travels" class="container">
+      <div class="division"></div>
+      <div class="content-text">
+        <h2>Places I've Been</h2>
+        <p>Travelling is one of my favourite hobbies – here's where it has taken me so far.</p>
+      </div>
+      <div id="travel-map" aria-label="World map of countries I have visited"></div>
+      <p id="travel-count" class="travel-count"></p>
+      <ul id="travel-list" class="travel-list"></ul>
+    </section>
+
     <footer id="footer">
       <div class="container">
         <a href="mailto:lennart@pieperjohanns.org">lennart@pieperjohanns.org</a>
@@ -328,5 +337,8 @@
       </div>
     </footer>
     <script src="js/script.js"></script>
+    <script src="assets/vendor/leaflet/leaflet.js"></script>
+    <script src="js/travels.js"></script>
+    <script src="js/travel-map.js"></script>
   </body>
 </html>
