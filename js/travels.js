@@ -92,6 +92,7 @@ const visitedPlaces = [
   { name: "Gibraltar", coords: [36.1445, -5.353] },
   { name: "Glasgow", coords: [55.8642, -4.2518] },
   { name: "Gothenburg", coords: [57.7089, 11.9746] },
+  { name: "Gran Canaria", coords: [27.9202, -15.5474] },
   { name: "Ibiza", coords: [38.9067, 1.4206] },
   { name: "Isola Bella", coords: [45.8966, 8.5262], note: "Lago Maggiore" },
   { name: "Jūrmala", coords: [56.968, 23.7704] },
