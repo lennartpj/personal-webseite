@@ -42,6 +42,7 @@ const visitedCountries = [
   "Peru",
   "Poland",
   "Portugal",
+  "Scotland",
   "Singapore",
   "Slovakia",
   "Slovenia",
