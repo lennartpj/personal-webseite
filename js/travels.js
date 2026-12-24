@@ -54,6 +54,7 @@ const visitedCountries = [
 //    "note" ist optional und erscheint beim Klick auf den Pin.
 const visitedPlaces = [
   // Beispiel: { name: "Berlin", coords: [52.52, 13.405], note: "2023" },
+  { name: "Abu Dhabi", coords: [24.4539, 54.3773] },
   { name: "Alanya", coords: [36.5409, 30.5568] },
   { name: "Barcelona", coords: [41.3874, 2.1686] },
   { name: "Belize City", coords: [17.5083, -88.2056] },
