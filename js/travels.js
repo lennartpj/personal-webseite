@@ -44,6 +44,7 @@ const visitedCountries = [
   "Singapore",
   "Spain",
   "Turkey",
+  "United Arab Emirates",
   "United Kingdom",
   "United States of America",
 ];
@@ -66,6 +67,7 @@ const visitedPlaces = [
   { name: "Copenhagen", coords: [55.6771, 12.5706] },
   { name: "Cozumel", coords: [20.479, -86.9775] },
   { name: "Cusco", coords: [-13.532, -71.9675] },
+  { name: "Dubai", coords: [25.2048, 55.2708] },
   { name: "Dublin", coords: [53.3444, -6.2614] },
   { name: "Dunakeszi", coords: [47.6012, 19.1122] },
   { name: "El Alto", coords: [-16.5047, -68.1633] },
