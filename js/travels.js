@@ -81,6 +81,7 @@ const visitedPlaces = [
   { name: "Cairo", coords: [30.0456, 31.2321] },
   { name: "Carcassonne", coords: [43.213, 2.3491] },
   { name: "Cartagena", coords: [10.4203, -75.5463] },
+  { name: "Collioure", coords: [42.5267, 3.0835] },
   { name: "Copenhagen", coords: [55.6771, 12.5706] },
   { name: "Córdoba", coords: [37.8882, -4.7794] },
   { name: "Cozumel", coords: [20.479, -86.9775] },
