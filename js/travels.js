@@ -138,6 +138,7 @@ const visitedPlaces = [
   { name: "Ronda", coords: [36.7423, -5.1671] },
   { name: "Salzburg", coords: [47.8095, 13.055] },
   { name: "San Sebastián", coords: [43.3183, -1.9812] },
+  { name: "Schwarzwald", coords: [48.13, 8.2] },
   { name: "Seville", coords: [37.3891, -5.9845] },
   { name: "Singapore", coords: [1.2764, 103.8624] },
   { name: "Sofia", coords: [42.6977, 23.3219] },
