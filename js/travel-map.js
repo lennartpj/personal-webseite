@@ -22,13 +22,10 @@
   fetch("assets/map/countries.geo.json")
     .then((r) => r.json())
     .then((geo) => {
-      const found = [];
-
       L.geoJSON(geo, {
         style: (feature) => {
           const p = feature.properties.name.toLowerCase();
           const visited = wanted.has(p) || wanted.has(feature.id.toLowerCase());
-          if (visited) found.push(feature.properties.name);
           return { className: visited ? "country visited" : "country", weight: 0.6 };
         },
         onEachFeature: (feature, layer) => {
@@ -37,16 +34,17 @@
       }).addTo(map);
 
       // Warn about entries that didn't match any country on the map
-      const matched = new Set();
+      const mapNames = new Map();
       geo.features.forEach((f) => {
-        matched.add(f.properties.name.toLowerCase());
-        matched.add(f.id.toLowerCase());
+        mapNames.set(f.properties.name.toLowerCase(), f.properties.name);
+        mapNames.set(f.id.toLowerCase(), f.properties.name);
       });
       visitedCountries
-        .filter((c) => !matched.has(c.trim().toLowerCase()))
+        .filter((c) => !mapNames.has(c.trim().toLowerCase()))
         .forEach((c) => console.warn(`travel map: country "${c}" not found – check spelling or add it as a place`));
 
-      renderList(found.sort());
+      // List every visited country, including small ones without a map shape
+      renderList(visitedCountries.map((c) => mapNames.get(c.trim().toLowerCase()) || c.trim()).sort());
       drawPlaces();
     });
 
