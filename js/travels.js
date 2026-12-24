@@ -99,6 +99,7 @@ const visitedPlaces = [
   { name: "Rhodes", coords: [36.4271, 28.2016] },
   { name: "Riga", coords: [56.955, 24.1178] },
   { name: "Rio de Janeiro", coords: [-22.9861, -43.1893] },
+  { name: "San Sebastián", coords: [43.3183, -1.9812] },
   { name: "Singapore", coords: [1.2764, 103.8624] },
   { name: "Strasbourg", coords: [48.5812, 7.7514] },
   { name: "Szczecin", coords: [53.4242, 14.5601] },
