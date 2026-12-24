@@ -70,6 +70,7 @@ const visitedPlaces = [
   { name: "Bogotá", coords: [4.711, -74.0721] },
   { name: "Bremen", coords: [53.0793, 8.8017] },
   { name: "Brussels", coords: [50.8471, 4.3522] },
+  { name: "Budapest", coords: [47.4979, 19.0402] },
   { name: "Buenos Aires", coords: [-34.5834, -58.3964] },
   { name: "Burgos", coords: [42.3439, -3.6969] },
   { name: "Cairo", coords: [30.0456, 31.2321] },
