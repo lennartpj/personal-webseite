@@ -67,6 +67,7 @@ const visitedPlaces = [
   { name: "Cusco", coords: [-13.532, -71.9675] },
   { name: "Dublin", coords: [53.3444, -6.2614] },
   { name: "Dunakeszi", coords: [47.6012, 19.1122] },
+  { name: "El Alto", coords: [-16.5047, -68.1633] },
   { name: "Frankfurt am Main", coords: [50.1109, 8.6821] },
   { name: "Gibraltar", coords: [36.1445, -5.353] },
   { name: "Köln", coords: [50.9375, 6.9603] },
