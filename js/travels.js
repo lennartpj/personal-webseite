@@ -57,6 +57,7 @@ const visitedPlaces = [
   // Beispiel: { name: "Berlin", coords: [52.52, 13.405], note: "2023" },
   { name: "Abu Dhabi", coords: [24.4539, 54.3773] },
   { name: "Alanya", coords: [36.5409, 30.5568] },
+  { name: "Alcúdia", coords: [39.8532, 3.1214] },
   { name: "Bangkok", coords: [13.7563, 100.5018] },
   { name: "Barcelona", coords: [41.3874, 2.1686] },
   { name: "Belize City", coords: [17.5083, -88.2056] },
