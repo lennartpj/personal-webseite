@@ -117,7 +117,7 @@ const visitedPlaces = [
   { name: "Ljubljana", coords: [46.0569, 14.5058] },
   { name: "London", coords: [51.5009, -0.122] },
   { name: "Lucerne", coords: [47.0502, 8.3093] },
-  { name: "Machupicchu", coords: [-13.1652, -72.5436] },
+  { name: "Machu Picchu", coords: [-13.1652, -72.5436] },
   { name: "Málaga", coords: [36.7213, -4.4214] },
   { name: "Marrakesh", coords: [31.6256, -7.9883] },
   { name: "Medellín", coords: [6.2442, -75.5812] },
