@@ -66,6 +66,7 @@ const visitedPlaces = [
   { name: "Belize City", coords: [17.5083, -88.2056] },
   { name: "Berlin", coords: [52.52, 13.405] },
   { name: "Bilbao", coords: [43.263, -2.935] },
+  { name: "Bled", coords: [46.3683, 14.1146] },
   { name: "Bogotá", coords: [4.711, -74.0721] },
   { name: "Bremen", coords: [53.0793, 8.8017] },
   { name: "Brussels", coords: [50.8471, 4.3522] },
