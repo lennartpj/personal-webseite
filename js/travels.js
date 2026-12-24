@@ -130,6 +130,7 @@ const visitedPlaces = [
   { name: "Strasbourg", coords: [48.5812, 7.7514] },
   { name: "Stresa", coords: [45.885, 8.535], note: "Lago Maggiore" },
   { name: "Szczecin", coords: [53.4242, 14.5601] },
+  { name: "Tenerife", coords: [28.2916, -16.6291] },
   { name: "Turin", coords: [45.0703, 7.6869] },
   { name: "Ubud", coords: [-8.5181, 115.2592] },
   { name: "Valencia", coords: [39.4699, -0.3763] },
