@@ -110,6 +110,7 @@ const visitedPlaces = [
   { name: "Singapore", coords: [1.2764, 103.8624] },
   { name: "Strasbourg", coords: [48.5812, 7.7514] },
   { name: "Szczecin", coords: [53.4242, 14.5601] },
+  { name: "Turin", coords: [45.0703, 7.6869] },
   { name: "Ubud", coords: [-8.5181, 115.2592] },
   { name: "Valencia", coords: [39.4699, -0.3763] },
   { name: "Velden am Wörther See", coords: [46.6112, 14.0444] },
