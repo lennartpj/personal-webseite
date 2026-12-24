@@ -63,6 +63,7 @@ const visitedPlaces = [
   { name: "Abu Dhabi", coords: [24.4539, 54.3773] },
   { name: "Alanya", coords: [36.5409, 30.5568] },
   { name: "Alcúdia", coords: [39.8532, 3.1214] },
+  { name: "Amsterdam", coords: [52.3676, 4.9041] },
   { name: "Ascona", coords: [46.157, 8.7726], note: "Lago Maggiore" },
   { name: "Badacsony", coords: [46.792, 17.505], note: "Lake Balaton" },
   { name: "Bangkok", coords: [13.7563, 100.5018] },
