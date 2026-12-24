@@ -93,6 +93,7 @@ const visitedPlaces = [
   { name: "Nicosia", coords: [35.166, 33.36] },
   { name: "Ocho Rios", coords: [18.4122, -77.1108] },
   { name: "Oldenburg", coords: [53.1435, 8.2146] },
+  { name: "Phuket", coords: [7.8804, 98.3923] },
   { name: "Prague", coords: [50.0867, 14.4245] },
   { name: "Reykjavík", coords: [64.1466, -21.9426] },
   { name: "Rhodes", coords: [36.4271, 28.2016] },
