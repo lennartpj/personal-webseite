@@ -88,7 +88,6 @@ const visitedPlaces = [
   { name: "Limón", coords: [9.8987, -82.9768] },
   { name: "London", coords: [51.5009, -0.122] },
   { name: "Machupicchu", coords: [-13.1652, -72.5436] },
-  { name: "Mallorca", coords: [39.6953, 3.0176] },
   { name: "Marrakesh", coords: [31.6256, -7.9883] },
   { name: "Medellín", coords: [6.2442, -75.5812] },
   { name: "Milan", coords: [45.4646, 9.19] },
