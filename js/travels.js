@@ -84,6 +84,7 @@ const visitedPlaces = [
   { name: "Dunakeszi", coords: [47.6012, 19.1122] },
   { name: "Edinburgh", coords: [55.9533, -3.1883] },
   { name: "El Alto", coords: [-16.5047, -68.1633] },
+  { name: "Fort Augustus", coords: [57.1448, -4.6805], note: "Loch Ness" },
   { name: "Frankfurt am Main", coords: [50.1109, 8.6821] },
   { name: "Gibraltar", coords: [36.1445, -5.353] },
   { name: "Glasgow", coords: [55.8642, -4.2518] },
