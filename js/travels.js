@@ -124,6 +124,7 @@ const visitedPlaces = [
   { name: "Ubud", coords: [-8.5181, 115.2592] },
   { name: "Valencia", coords: [39.4699, -0.3763] },
   { name: "Velden am Wörther See", coords: [46.6112, 14.0444] },
+  { name: "Vienna", coords: [48.2082, 16.3738] },
   { name: "Zagreb", coords: [45.8087, 15.978] },
   { name: "Zwickau", coords: [50.7189, 12.4964] },
 ];
