@@ -98,6 +98,7 @@ const visitedPlaces = [
   { name: "Köln", coords: [50.9375, 6.9603] },
   { name: "La Paz", coords: [-16.4955, -68.1357] },
   { name: "La Romana", coords: [18.4146, -68.9604] },
+  { name: "Lanzarote", coords: [29.0469, -13.59] },
   { name: "Leipzig", coords: [51.3397, 12.3731] },
   { name: "Lima", coords: [-12.0381, -77.0449] },
   { name: "Limón", coords: [9.8987, -82.9768] },
