@@ -115,6 +115,7 @@ const visitedPlaces = [
   { name: "Milan", coords: [45.4646, 9.19] },
   { name: "Münster", coords: [51.9607, 7.6261] },
   { name: "Muscat", coords: [23.588, 58.3829] },
+  { name: "Nessebar", coords: [42.6591, 27.736] },
   { name: "New York", coords: [40.7128, -74.006] },
   { name: "Nicosia", coords: [35.166, 33.36] },
   { name: "Ocho Rios", coords: [18.4122, -77.1108] },
