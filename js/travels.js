@@ -79,6 +79,7 @@ const visitedPlaces = [
   { name: "El Alto", coords: [-16.5047, -68.1633] },
   { name: "Frankfurt am Main", coords: [50.1109, 8.6821] },
   { name: "Gibraltar", coords: [36.1445, -5.353] },
+  { name: "Ibiza", coords: [38.9067, 1.4206] },
   { name: "Köln", coords: [50.9375, 6.9603] },
   { name: "La Paz", coords: [-16.4955, -68.1357] },
   { name: "La Romana", coords: [18.4146, -68.9604] },
