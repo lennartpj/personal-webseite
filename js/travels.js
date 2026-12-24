@@ -19,7 +19,7 @@ const visitedCountries = [
   "Croatia",
   "Cuba",
   "Cyprus",
-  "Czechia",
+  "Czech Republic",
   "Denmark",
   "Dominican Republic",
   "Egypt",
